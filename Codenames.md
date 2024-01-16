@@ -12,8 +12,8 @@ So the codename for **v0.1-dev** was change to **Āēr**, and then version was u
 
 # Codenames
 
-* **v0.1-dev**, **v1.0-dev** - Codenames: **UrbanDasher-1** and later **Āēr** "Air", Pronouncation - /ˈaː.eːr/) (Unreleased)
+* **v0.1-dev**, **v1.0-dev** - Codenames: **UrbanDasher-1** and later **Āēr** (means "Air", Pronouncation - /ˈaː.eːr/) (Unreleased)
 
-* **v1.0** - Codename: **Saxum** ("Stone or Rock", Pronouncation - /ˈsak.sum/) (Planned initial release)
+* **v1.0** - Codename: **Saxum** (means "Stone" or "Rock", Pronouncation - /ˈsak.sum/) (Planned initial release)
 
-* **v1.1** - Codename: **Granitum** ("Granite") (Planned release)
+* **v1.1** - Codename: **Granitum** (means "Granite") (Planned release)
