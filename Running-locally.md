@@ -1,5 +1,3 @@
-## Running locally
-
 1. Either:
    * Download a zip with the repository files by clicking green **Code** button and then clicking **Download ZIP** (simplest);
 
