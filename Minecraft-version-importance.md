@@ -1,5 +1,3 @@
-# Version importance
-
 Functionality for versions will be added in waves by following priority:
 
 1. **Versions <= Beta 1.7.3** - These are highest priority.
