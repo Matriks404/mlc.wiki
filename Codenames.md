@@ -1,6 +1,6 @@
 # Basic info
 
-This page lists codenames of MLC.
+This page lists codenames of **mlc**.
 
 The original codename of the first version was **UrbanDasher-1**, which was randomly generated using [this website](https://www.fantasynamegenerators.com/code-names.php).
 
