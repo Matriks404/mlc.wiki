@@ -1,4 +1,4 @@
-Currently mlc works on:
+Currently **mlc** works on:
 
 * Modern web browsers (but for now tested only on latest Firefox)
 
