@@ -1,4 +1,4 @@
-# Info
+# Basic info
 
 This page lists codenames of MLC.
 
