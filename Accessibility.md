@@ -1,5 +1,3 @@
-# Accessibility
-
 Current accessibility features:
 
 * Website applies high contrast theme when applicable.
