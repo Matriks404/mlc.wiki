@@ -1,7 +1,7 @@
 1. Either:
    * Download a zip with the repository files by clicking green **Code** button and then clicking **Download ZIP** (simplest);
 
-   * or use `git clone` command (recommended) in your operating system's console (recommended), note that you might need to install [git](https://git-scm.com/) first.
+   * or use `git clone` command in your operating system's console (recommended), but note that you might need to install [git](https://git-scm.com/) first.
 
      * After making sure you have git installed you just need to enter following command in your console: `git clone https://github.com/Matriks404/mlc.git`
 
